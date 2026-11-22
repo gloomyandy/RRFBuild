@@ -18,7 +18,7 @@ done
 # And the toolboards
 cp ${OUTPUT}/expansion/* ziptmp
 # remove picocan boards
-rm ziptmp/*_picocan.uf2
+rm ziptmp/*_picocan.uf2 2> /dev/null || true
 # create the SBC zip
 (cd ziptmp; /c/Windows/SysWOW64/tar.exe -a -c -f ../${OUTPUT}/STM32RepRapFirmwareSBC.zip *)
 
