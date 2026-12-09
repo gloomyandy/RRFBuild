@@ -110,7 +110,8 @@
 			"cstdbool": "cpp",
 			"*.ipp": "cpp",
 			"stm32h7xx_ll_gpio.h": "c",
-			"stm32f4xx_ll_gpio.h": "c"
+			"stm32f4xx_ll_gpio.h": "c",
+			"text_encoding": "cpp"
 		},
 	}
 }
